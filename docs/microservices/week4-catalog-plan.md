@@ -58,6 +58,7 @@ flowchart TD
 | `"notebook"` | `"สมุดบันทึก"` | `12900` | `true` |
 | `"eraser"` | `"ยางลบ"` | `800` | `true` |
 
+### ตารางผลที่คาด (Expected Results — 5 กรณี)
 ## Query และผลลัพธ์ที่คาด (Status & Response)
 - **(ไม่ระบุ Query)** -> Status `200` : แสดงสินค้าทั้งหมด 3 รายการ (pen, notebook, eraser)
 - **`?available=true`** -> Status `200` : ได้เฉพาะสินค้าที่พร้อมขาย 2 รายการ (notebook, eraser)
